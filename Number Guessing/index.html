@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="menuScreen" class="container active">
+    <h1>🎯 Number Guessing Game</h1>
+    <p>Select a mode to start playing</p>
+    <button onclick="setDifficulty('easy')">Easy </button>
+    <button onclick="setDifficulty('hard')">Hard </button>
+  </div>
+
+  <div id="gameScreen" class="container">
+    <h1>Guess the Number</h1>
+    <p>Guess a number between <strong>1</strong> and <strong>100</strong></p>
+
+    <input type="number" id="guessInput" placeholder="Enter your guess">
+    <button onclick="checkGuess()">Submit Guess</button>
+    <button onclick="resetGame()">Restart</button>
+    <button onclick="backToMenu()">Back to Menu</button>
+
+    <p id="message"></p>
+    <p id="attempts"></p>
+  </div>
+
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2 id="popupTitle"></h2>
+      <p id="popupMessage"></p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

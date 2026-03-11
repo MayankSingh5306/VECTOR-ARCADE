@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tttcsspart.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div id="mode-selection" class="card">
+            <h1 class="game-title">Choose Your Game</h1>
+            <div class="button-container">
+                <button id="pvc-button" class="button cream">Play vs. Computer</button>
+                <button id="pvp-button" class="button purple">Play vs. Friend</button>
+            </div>
+        </div>
+
+        <main id="game-container" class="card hidden">
+            <h1 class="game-title">Tic-Tac-Toe</h1>
+            <p id="status-display" class="status-text"></p>
+            <div id="game-board">
+            </div>
+            <div class="button-container">
+                <button id="restart-button" class="button cream">Restart Game</button>
+                <button id="change-mode-button" class="button purple">Change Mode</button>
+            </div>
+        </main>
+    </div>
+
+    <div id="winner-popup" class="popup hidden">
+        <div class="popup-content">
+            <p id="winner-message"></p>
+            <button id="close-popup" class="button cream">Close</button>
+        </div>
+    </div>
+
+    <script src="tttjspart.js"></script>
+</body>
+
+</html>

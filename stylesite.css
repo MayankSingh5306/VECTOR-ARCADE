@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1d0400;
+    color: aqua;
+}
+
+/* Main Body (background part) */
+.main {
+    background-image: url(images/mainBackgroundImage.png);
+    background-size: max(1600px, 100vw);
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 730px;
+    width: 100%;
+    position: relative;
+    /* opacity: 0.8; */
+}
+
+/* Navigation bar  */
+nav {
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 45px;
+    justify-content: space-around;
+    gap: 120px;
+}
+
+.logoicon{
+    width: 40px;
+    padding-right: 5px;
+}
+
+.navbutton {
+    color: #ecd8d8;
+    text-decoration: none;
+    padding: 0px 15px;
+}
+
+.navbar {
+    padding-top: 12px;
+}
+
+.navlogo {
+    font-size: xx-large;
+    font-weight: 400;
+}
+
+.leftlogo {
+    color: white;
+    font-family: "Anton", sans-serif;
+    font-style: normal;
+}
+
+.rightlogo {
+    color: #e53935;
+    font-family: "Anton", sans-serif;
+    font-style: normal;
+}
+
+/* Main body in background part  */
+.Main-Logo {
+    font-size: 82px;
+    padding: 50px;
+}
+
+.whitepart {
+    background-color: white;
+    height: 5px;
+    width: 280px;
+    margin: 0px 50px;
+}
+
+.mainpara1 {
+    color: #e53935;
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    padding: 0px 50px;
+    padding-top: 25px;
+
+}
+
+.mainpara2 {
+    color: #ecd8d8;
+    padding: 35px 50px;
+    font-size: large;
+}
+
+.greypart {
+    background-color: #5c5454;
+    height: 5px;
+    width: 99vw;
+}
+
+.first {
+    display: flex;
+    width: 60vw;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    color: white;
+}
+
+.first1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.span1 {
+    font-size: xxx-large;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+.span2 {
+    font-size: x-large;
+    font-family: sans-serif;
+}
+
+.span3 {
+    background-color: #e53935;
+    margin: 20px 0px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight: 600;
+    font-family: sans-serif;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.span3:hover {
+    transform: scale(1.1); 
+    background-color: #e53935;
+}
+.playbutton {
+    text-decoration: none;
+    color: white;
+
+}
+
+.first2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.firstimg {
+    width: 14vw;
+    border-radius: 10px;
+    margin: 15px 15px;
+}
+.secondimg {
+    width: 20vw;
+    border-radius: 20px;
+    margin: 15px 15px;
+}
+.thirdimg {
+    width: 22vw;
+    border-radius: 30px;
+    margin: 15px 15px;
+}
+.fourthimg {
+    width: 23vw;
+    border-radius: 30px;
+    margin: 15px 15px;
+
+}
+
+.about{
+    background-color: #a5a3a3;
+    color: black;
+    font-family: sans-serif;
+    list-style-position: inside;
+    padding:40px;
+}
+
+
+#Contact-Us{
+    background-color: #a5a3a3;
+
+}
+.grey-part {
+    background-color: #5c5454;
+    height: 5px;
+    width: 90vw;
+    margin: 0px 5vw;
+    margin-bottom: 10px;
+}
+
+.contact-us h3{
+    padding: 20px 40px;
+    color: black;
+    font-family: sans-serif;
+    
+}
+
+.contact-us div{
+    display: flex;
+    padding:0px 40px;
+    padding-bottom: 40px;
+    justify-content: space-around;
+    color: black;
+    font-family: sans-serif;
+}
+
+@media screen and (max-width: 610px) {
+
+    nav {
+        gap: 0px;
+    }
+
+    .navbutton {
+    padding: 0px 5px;
+    }
+
+    .navlogo {
+    font-size: x-large;
+    }
+
+    .logoicon{
+    width: 28px;
+    padding-right: 5px;
+    }
+
+    .Main-Logo {
+        font-size: 60px;
+        padding: 30px;
+    }
+
+    .whitepart {
+        margin: 0px 30px;
+    }
+
+    .mainpara1 {
+        font-size: 26px;
+        padding: 0px 30px;
+        padding-top: 25px;
+
+    }
+
+    .first {
+        width: 90vw;
+        flex-wrap: wrap;
+    }
+
+    .span1 {
+        font-size: x-large;
+        font-family: sans-serif;
+        font-weight: 900;
+    }
+
+    .span3 {
+    margin: 10px 0px;
+    padding: 10px;
+    font-size: larger;
+    font-weight: 600;
+}
+
+    .firstimg {
+        /* width: 15vw; */
+        padding: 0px;
+    }
+}
+
+@media screen and (max-width: 750px) {
+
+    .first{
+        width: 80vw;
+    }
+
+}
+
+@media screen and (max-width: 450px) {
+    .navbutton{
+        padding: 0px 2px;
+    }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Flip Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎴 Memory Flip Game</h1>
+    <div class="stats">
+      <span id="moves">Moves: 0 / 0</span>
+      <span id="timer">Time: 0s</span>
+    </div>
+    <div class="game-board" id="board"></div>
+    <div class="controls">
+      <button id="restart">🔄 Restart</button>
+      <a href="index.html" class="btn">🏠 Main Menu</a>
+    </div>
+  </div>
+
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <h2 id="popup-message">You Win!</h2>
+      <button onclick="location.href='index.html'">🏠 Main Menu</button>
+      <button onclick="location.reload()">🔄 Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

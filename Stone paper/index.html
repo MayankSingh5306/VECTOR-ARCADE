@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stone Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container active" id="start-page">
+    <h1>Stone Paper Scissors</h1>
+    <label for="rounds">Choose Best of:</label>
+    <select id="rounds">
+      <option value="7">7</option>
+      <option value="9">9</option>
+      <option value="11">11</option>
+    </select>
+    <br>
+
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <div class="container" id="game-page">
+    <h1>Stone Paper Scissors</h1>
+    <p class="result">Choose your move!</p>
+
+    <div class="arena">
+      <div class="box" id="player-box">?</div>
+      <div class="box" id="computer-box">?</div>
+    </div>
+
+    <div class="choices">
+      <button class="choice" data-choice="stone">Stone</button>
+      <button class="choice" data-choice="paper">Paper</button>
+      <button class="choice" data-choice="scissors">Scissors</button>
+    </div>
+
+    <div class="scoreboard">
+      <p>You: <span id="player-score">0</span></p>
+      <p>Computer: <span id="computer-score">0</span></p>
+    </div>
+
+    <div class="bottom-buttons">
+      <button class="reset-btn" id="reset-btn">Reset Game</button>
+      <button class="return-btn" id="return-btn">Return</button>
+    </div>
+  </div>
+
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2 id="popup-message"></h2>
+      <button id="popup-close">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
