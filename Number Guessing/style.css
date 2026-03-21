@@ -1,10 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
   background: linear-gradient(135deg, #306f73, #66a6ff);
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
+  padding: 15px;
   margin: 0;
 }
 
@@ -14,7 +19,8 @@ body {
   border-radius: 15px;
   text-align: center;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  width: 329px;
+  width: 100%;
+  max-width: 400px;
   display: none; 
 }
 
@@ -28,13 +34,15 @@ h1 {
 
 input {
   padding: 8px;
-  width: 80%;
+  width: 100%;
+  font-size: 16px;
   margin: 10px 0;
   border-radius: 5px;
   border: 1px solid #aaa;
 }
 
 button {
+  min-width: 110px;
   padding: 10px 15px;
   margin: 5px;
   border: none;
@@ -47,6 +55,12 @@ button {
 
 button:hover {
   background-color: #558de8;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 #message {
@@ -82,4 +96,19 @@ button:hover {
 .popup-content h2 {
   margin-top: 0;
   color: #333;
+}
+
+@media (max-width: 480px){
+  .container {
+    max-width: 100%;
+    width: 100%;
+    padding: 20px;
+  }
+  button {
+    width: 100%;
+  }
+  h1 {
+    font-size: 20px;
+  }
+
 }
