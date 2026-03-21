@@ -6,6 +6,7 @@
 }
 
 body {
+    user-select: none;
     background-color: #1d0400;
     color: aqua;
 }
@@ -281,5 +282,29 @@ nav {
 @media screen and (max-width: 450px) {
     .navbutton{
         padding: 0px 2px;
+    }
+    .secondimg{
+        border-radius: 14px;
+    }
+    .thirdimg,.fourthimg{
+        border-radius: 20px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .navbar{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 394px) {
+    .mainpara2{
+        padding: 20px 50px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    nav{
+        padding-bottom: 10px;
     }
 }
