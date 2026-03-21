@@ -1,4 +1,5 @@
 body {
+  user-select: none;
   margin: 0;
   min-height: 100vh;
   display: flex;
@@ -15,6 +16,7 @@ body {
   max-width: 900px;
   width: 90%;
   box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  margin: 10px;
 }
 
 
@@ -38,6 +40,8 @@ body {
 }
 
 .game-board {
+  width: 100%;
+  max-width: 500px;
   display: grid;
   gap: 10px;
   justify-content: center;
@@ -55,7 +59,6 @@ body {
 .card {
   background: linear-gradient(135deg, #000000, #284976);
   color: #fff;
-  font-size: 2rem;
   font-weight: bold;
   border-radius: 10px;
   display: flex;
@@ -64,6 +67,9 @@ body {
   cursor: pointer;
   aspect-ratio: 1/1;
   transition: transform 0.3s, background 0.3s;
+  width: 100%;
+  max-width: 100px;
+  font-size: clamp(1rem, 4vw, 2rem);
 }
 
 .card.flip {
@@ -120,6 +126,7 @@ body {
 
 .popup-content {
   background: white;
+  margin: 10px;
   padding: 30px;
   border-radius: 12px;
   text-align: center;
@@ -159,9 +166,20 @@ body {
 
   .game-board[data-mode="easy"],
   .game-board[data-mode="hard"] {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
   }
-
+  .game-container {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0;
+    margin: 10px;
+  }
+  .card {
+    width: 70px;
+    height: 70px;
+    font-size: 1.5rem;
+  }
   .controls {
     display: none;
   }
